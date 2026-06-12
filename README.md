@@ -1,5 +1,4 @@
-# Distributed Task Scheduler
-
+# Distributed Task Orchestration System
 A distributed task execution platform that allows users to submit background jobs, process them asynchronously using a worker system, and track their status in real time.
 
 ## Overview
